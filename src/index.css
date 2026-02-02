@@ -1,0 +1,45 @@
+body {
+  margin: 0;
+  background: #05070a;
+  color: white;
+  font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
+}
+
+a {
+  color: #4fc3f7;
+  text-decoration: none;
+}
+
+canvas {
+  width: 100% !important;
+  height: 100vh !important;
+  display: block;
+}
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  background: #05070a;
+}
+
+/* STATIC LOGO BACKGROUND */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  background:
+    radial-gradient(circle at center, rgba(79,195,247,0.12), transparent 0%),
+    url("././assets/logo.png") center / 650px no-repeat;
+  opacity: 0.65;
+  z-index: -1;
+  pointer-events: none;
+}
+@keyframes floatBg {
+  0% {
+    transform: translateY(0px);
+  }
+  100% {
+    transform: translateY(-40px);
+  }
+}
+
